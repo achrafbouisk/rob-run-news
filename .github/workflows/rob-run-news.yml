@@ -2,7 +2,7 @@ name: ROB RUN news
 
 on:
   schedule:
-    - cron: "*/15 * * * *"   # every 15 minutes
+        - cron: "17 9,21 * * *"
   workflow_dispatch:          # lets you run it by hand from the Actions tab
 
 permissions:
